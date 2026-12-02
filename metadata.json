@@ -1,0 +1,6 @@
+{
+  "name": "Aetheris — Gravitational N-Body Observatory",
+  "description": "Real-time 3D gravitational N-body and Solar System simulator with Velocity Verlet integration, interactive spacetime curvature, Kepler law verification, live energy telemetry, and automated presentation mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
